@@ -1,0 +1,20 @@
+{
+    "name": "tugas/aws-console-manager",
+    "description": "Web console for managing AWS S3 buckets and EC2 instances",
+    "require": {
+        "php": ">=7.2.5",
+        "aws/aws-sdk-php": "3.316.5"
+    },
+    "config": {
+        "policy": {
+            "advisories": {
+                "block": false
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "includes/"
+        }
+    }
+}
